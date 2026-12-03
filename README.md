@@ -7,7 +7,7 @@ I build web applications and backend systems with a focus on clean architecture,
 I have hands-on experience developing REST APIs, designing database models, integrating frontend applications, and working with cloud deployments.
 
 ### 📄 Resume
-[View or Download my Resume (PDF)](paste-your-copied-github-pdf-url-here)
+[View or Download my Resume (PDF)](https://github.com/tushar2902/tusharraghatate/blob/main/Resume_Tuahar.pdf)
 
 ### 🛠️ Tech Stack
 
