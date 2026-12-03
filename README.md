@@ -6,6 +6,9 @@ I build web applications and backend systems with a focus on clean architecture,
 
 I have hands-on experience developing REST APIs, designing database models, integrating frontend applications, and working with cloud deployments.
 
+### 📄 Resume
+[View or Download my Resume (PDF)](paste-your-copied-github-pdf-url-here)
+
 ### 🛠️ Tech Stack
 
 **Backend**
